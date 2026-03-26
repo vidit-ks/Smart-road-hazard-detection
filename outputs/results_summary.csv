@@ -1,0 +1,8 @@
+image,hazards,largest_area_pixels,score,severity
+crack1.jpg,0,0,0,Low
+crack2.jpg,0,0,0,Low
+normal1.jpg,0,0,0,Low
+normal2.jpg,0,0,0,Low
+pothole1.jpg,0,0,0,Low
+road1.jpg,0,0,0,Low
+road2.jpg,2,67095.0,5,Medium
